@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Balaji M — AI Full Stack Engineer. Building scalable web applications, backend APIs, and AI-powered platforms using Python, FastAPI, React.js, LangChain, and more." />
+  <meta name="keywords" content="Balaji M, AI Engineer, Full Stack Developer, Python, FastAPI, React, LangChain, RAG, Portfolio" />
+  <meta name="author" content="Balaji M" />
+  <meta property="og:title" content="Balaji M — AI Full Stack Engineer" />
+  <meta property="og:description" content="Portfolio of Balaji M — Building AI-powered full-stack applications with Python, React, and LangChain." />
+  <meta property="og:type" content="website" />
+  <title>Balaji M — AI Full Stack Engineer</title>
+
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- Scroll Progress Bar -->
+<div class="progress-bar" id="progress-bar"></div>
+
+<!-- ============================
+     NAVIGATION
+     ============================ -->
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">B<span>M</span></a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about"      class="nav-link">About</a></li>
+        <li><a href="#skills"     class="nav-link">Skills</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#projects"   class="nav-link">Projects</a></li>
+        <li><a href="#education"  class="nav-link">Education</a></li>
+        <li><a href="#contact"    class="nav-link">Contact</a></li>
+        <li>
+          <a href="Balaji_M_Resume.pdf" download class="nav-cta" id="nav-resume-btn">
+            <i class="fa-solid fa-download"></i> Resume
+          </a>
+        </li>
+      </ul>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- ============================
+     HERO SECTION
+     ============================ -->
+<section id="hero">
+  <div class="orb-1"></div>
+  <div class="orb-2"></div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="dot"></span>
+        Available for opportunities
+      </div>
+
+      <h1 class="hero-name">
+        Hi, I'm <span class="gradient-text">Balaji M</span>
+      </h1>
+
+      <p class="hero-title" id="typed-text">
+        <span id="typed"></span><span class="cursor"></span>
+      </p>
+
+      <p class="hero-desc">
+        AI Full Stack Engineer with <strong>3.7+ years</strong> of experience building scalable web applications,
+        backend APIs, and AI-powered platforms. Passionate about turning complex problems into elegant, intelligent solutions.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#projects" class="btn-primary" id="hero-view-work">
+          <i class="fa-solid fa-rocket"></i> View My Work
+        </a>
+        <a href="#contact" class="btn-secondary" id="hero-contact">
+          <i class="fa-solid fa-paper-plane"></i> Get In Touch
+        </a>
+      </div>
+
+      <div class="hero-socials">
+        <a href="mailto:balajikrishna44589@gmail.com" class="social-link" data-tooltip="Email" id="hero-email-link">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+        <a href="https://linkedin.com/in/balajikrishna1798" target="_blank" rel="noopener" class="social-link" data-tooltip="LinkedIn" id="hero-linkedin-link">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+        <a href="https://github.com/balajikrishna1798" target="_blank" rel="noopener" class="social-link" data-tooltip="GitHub" id="hero-github-link">
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <a href="tel:+918825539047" class="social-link" data-tooltip="Phone" id="hero-phone-link">
+          <i class="fa-solid fa-phone"></i>
+        </a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat-item">
+          <div class="stat-number">3.7+</div>
+          <div class="stat-label">Years Experience</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">5+</div>
+          <div class="stat-label">Key Projects</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">3</div>
+          <div class="stat-label">Companies</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">15+</div>
+          <div class="stat-label">Technologies</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================
+     ABOUT SECTION
+     ============================ -->
+<section id="about">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-label">Get to Know Me</p>
+      <h2 class="section-title">About <span>Me</span></h2>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-visual reveal-left">
+        <div class="avatar-ring">
+          <div class="avatar-inner">BM</div>
+        </div>
+        <div class="about-info-cards">
+          <div class="info-card">
+            <div class="label">Role</div>
+            <div class="value">AI Engineer</div>
+          </div>
+          <div class="info-card">
+            <div class="label">Experience</div>
+            <div class="value">3.7+ Years</div>
+          </div>
+          <div class="info-card">
+            <div class="label">Location</div>
+            <div class="value">Chennai, IN</div>
+          </div>
+          <div class="info-card">
+            <div class="label">Status</div>
+            <div class="value" style="color: #34d399;">Available</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-text reveal-right">
+        <h3>AI Full Stack Engineer &amp; Python Developer</h3>
+        <p>
+          I'm an <span class="highlight">AI Full Stack Engineer</span> with 3.7+ years of experience crafting scalable
+          web applications, powerful backend APIs, and intelligent AI-driven platforms. My expertise spans across
+          the entire development stack — from pixel-perfect frontends to robust backend systems.
+        </p>
+        <p>
+          I specialize in <span class="highlight">Agentic AI</span>, <span class="highlight">RAG pipelines</span>,
+          and <span class="highlight">LLM integrations</span> using LangChain and LangGraph. Whether it's building
+          document Q&amp;A systems, healthcare workflow automation, or e-commerce platforms — I love turning
+          complex ideas into production-ready solutions.
+        </p>
+        <p>
+          Currently at <span class="highlight">Agilimed</span>, working on the IASORA healthcare platform,
+          where I build AI-driven workflow automation modules with FHIR data standards and cutting-edge
+          React + FastAPI + PostgreSQL stack.
+        </p>
+
+        <div class="about-tags">
+          <span class="tag"><i class="fa-solid fa-brain"></i> Agentic AI</span>
+          <span class="tag"><i class="fa-brands fa-python"></i> Python</span>
+          <span class="tag"><i class="fa-solid fa-bolt"></i> FastAPI</span>
+          <span class="tag"><i class="fa-brands fa-react"></i> React.js</span>
+          <span class="tag"><i class="fa-solid fa-database"></i> PostgreSQL</span>
+          <span class="tag"><i class="fa-solid fa-link"></i> LangChain</span>
+          <span class="tag"><i class="fa-solid fa-robot"></i> LLMs</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================
+     SKILLS SECTION
+     ============================ -->
+<section id="skills">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-label">What I Work With</p>
+      <h2 class="section-title">Technical <span>Skills</span></h2>
+    </div>
+
+    <div class="skills-grid">
+
+      <!-- Languages -->
+      <div class="skill-category reveal">
+        <div class="category-header">
+          <div class="category-icon blue"><i class="fa-solid fa-code" style="color:#38bdf8"></i></div>
+          <span class="category-name">Languages</span>
+        </div>
+        <div class="skill-pills">
+          <span class="skill-pill blue">Python</span>
+          <span class="skill-pill blue">JavaScript</span>
+          <span class="skill-pill blue">TypeScript</span>
+        </div>
+      </div>
+
+      <!-- Frontend -->
+      <div class="skill-category reveal">
+        <div class="category-header">
+          <div class="category-icon purple"><i class="fa-brands fa-react" style="color:#a5b4fc"></i></div>
+          <span class="category-name">Frontend</span>
+        </div>
+        <div class="skill-pills">
+          <span class="skill-pill purple">React.js</span>
+          <span class="skill-pill purple">Next.js</span>
+          <span class="skill-pill purple">TypeScript</span>
+          <span class="skill-pill purple">Redux Toolkit</span>
+          <span class="skill-pill purple">Tailwind CSS</span>
+          <span class="skill-pill purple">HTML5</span>
+          <span class="skill-pill purple">CSS3</span>
+          <span class="skill-pill purple">Responsive UI</span>
+        </div>
+      </div>
+
+      <!-- Backend -->
+      <div class="skill-category reveal">
+        <div class="category-header">
+          <div class="category-icon green"><i class="fa-solid fa-server" style="color:#6ee7b7"></i></div>
+          <span class="category-name">Backend</span>
+        </div>
+        <div class="skill-pills">
+          <span class="skill-pill green">FastAPI</span>
+          <span class="skill-pill green">Django</span>
+          <span class="skill-pill green">Django REST Framework</span>
+          <span class="skill-pill green">Node.js</span>
+          <span class="skill-pill green">Express.js</span>
+          <span class="skill-pill green">REST APIs</span>
+        </div>
+      </div>
+
+      <!-- Databases -->
+      <div class="skill-category reveal">
+        <div class="category-header">
+          <div class="category-icon orange"><i class="fa-solid fa-database" style="color:#fdba74"></i></div>
+          <span class="category-name">Databases</span>
+        </div>
+        <div class="skill-pills">
+          <span class="skill-pill orange">PostgreSQL</span>
+          <span class="skill-pill orange">MongoDB</span>
+          <span class="skill-pill orange">MySQL</span>
+          <span class="skill-pill orange">Database Design</span>
+          <span class="skill-pill orange">Query Optimization</span>
+        </div>
+      </div>
+
+      <!-- AI / LLM -->
+      <div class="skill-category reveal">
+        <div class="category-header">
+          <div class="category-icon pink"><i class="fa-solid fa-brain" style="color:#f9a8d4"></i></div>
+          <span class="category-name">AI / LLM</span>
+        </div>
+        <div class="skill-pills">
+          <span class="skill-pill pink">LangChain</span>
+          <span class="skill-pill pink">LangGraph</span>
+          <span class="skill-pill pink">Agentic AI</span>
+          <span class="skill-pill pink">RAG Pipelines</span>
+          <span class="skill-pill pink">LLM Agents</span>
+          <span class="skill-pill pink">Prompt Engineering</span>
+          <span class="skill-pill pink">Tool Calling</span>
+          <span class="skill-pill pink">Embeddings</span>
+          <span class="skill-pill pink">Vector Search</span>
+          <span class="skill-pill pink">MCP</span>
+          <span class="skill-pill pink">OpenAI</span>
+          <span class="skill-pill pink">Ollama</span>
+        </div>
+      </div>
+
+      <!-- Tools -->
+      <div class="skill-category reveal">
+        <div class="category-header">
+          <div class="category-icon cyan"><i class="fa-solid fa-wrench" style="color:#67e8f9"></i></div>
+          <span class="category-name">Tools &amp; Platforms</span>
+        </div>
+        <div class="skill-pills">
+          <span class="skill-pill cyan">Git</span>
+          <span class="skill-pill cyan">GitHub</span>
+          <span class="skill-pill cyan">Docker Basics</span>
+          <span class="skill-pill cyan">AWS Basics</span>
+          <span class="skill-pill cyan">Vercel</span>
+          <span class="skill-pill cyan">Render</span>
+          <span class="skill-pill cyan">Postman</span>
+          <span class="skill-pill cyan">Selenium</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================
+     EXPERIENCE SECTION
+     ============================ -->
+<section id="experience">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-label">Work History</p>
+      <h2 class="section-title">Professional <span>Experience</span></h2>
+    </div>
+
+    <div class="experience-timeline">
+
+      <!-- Agilimed -->
+      <div class="exp-item reveal">
+        <div class="exp-dot">🏥</div>
+        <div class="exp-card">
+          <div class="exp-header">
+            <span class="exp-company">Agilimed — IASORA Platform</span>
+            <span class="exp-period"><i class="fa-regular fa-calendar"></i> Feb 2025 – Present</span>
+          </div>
+          <div class="exp-role">AI Engineer &amp; Full Stack Developer</div>
+          <ul class="exp-bullets">
+            <li>Developed healthcare workflow automation modules using React.js, TypeScript, Python, FastAPI, PostgreSQL, REST APIs, and HL7 FHIR data structures.</li>
+            <li>Built configurable workflow steps including FHIR resource queries, data transformation, conditional logic, API actions, notifications, human tasks, and decision-support rules.</li>
+            <li>Integrated AI-driven backend workflows using LangChain, Agentic AI concepts, prompt engineering, and tool-based automation.</li>
+            <li>Improved dynamic workflow designer features by connecting frontend components with backend APIs for real-time configuration and execution.</li>
+            <li>Debugged complex workflow issues related to preview JSON, variable mapping, API failures, database handling, and execution logic.</li>
+            <li>Collaborated with product, QA, and engineering teams to deliver production-ready healthcare platform features.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Inoesis Technologies -->
+      <div class="exp-item reveal">
+        <div class="exp-dot">💡</div>
+        <div class="exp-card">
+          <div class="exp-header">
+            <span class="exp-company">Inoesis Technologies</span>
+            <span class="exp-period"><i class="fa-regular fa-calendar"></i> May 2023 – Nov 2024</span>
+          </div>
+          <div class="exp-role">AI Engineer &amp; Full Stack Developer</div>
+          <ul class="exp-bullets">
+            <li>Built and maintained full-stack applications using React.js, Next.js, Python, Django, FastAPI, PostgreSQL, MongoDB, and REST APIs.</li>
+            <li>Developed scalable backend APIs with Django REST Framework and FastAPI for business applications, AI workflows, and data processing.</li>
+            <li>Implemented responsive frontend features using React.js, Next.js, TypeScript, Tailwind CSS, and Redux Toolkit.</li>
+            <li>Worked on AI-enabled applications involving document processing, retrieval-based question answering, prompt engineering, and automation workflows.</li>
+            <li>Designed database models, handled API integrations, implemented validations, and supported deployment activities.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Optisol -->
+      <div class="exp-item reveal">
+        <div class="exp-dot">⚙️</div>
+        <div class="exp-card">
+          <div class="exp-header">
+            <span class="exp-company">Optisol Business Solutions</span>
+            <span class="exp-period"><i class="fa-regular fa-calendar"></i> Jul 2022 – Mar 2023</span>
+          </div>
+          <div class="exp-role">Full Stack Developer</div>
+          <ul class="exp-bullets">
+            <li>Developed internal enterprise modules using Python, React.js, Odoo, JavaScript, and PostgreSQL.</li>
+            <li>Built employee management, tracking, reporting, and workflow features for business process automation.</li>
+            <li>Integrated frontend screens with backend services and improved data visibility through custom modules and reports.</li>
+            <li>Supported debugging, testing, issue fixing, and enhancement activities for internal business applications.</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================
+     PROJECTS SECTION
+     ============================ -->
+<section id="projects">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-label">What I've Built</p>
+      <h2 class="section-title">Key <span>Projects</span></h2>
+    </div>
+
+    <div class="projects-grid">
+
+      <!-- QuickAns -->
+      <div class="project-card reveal">
+        <div class="project-icon">🤖</div>
+        <div class="project-name">QuickAns — Agentic AI Document Q&amp;A</div>
+        <p class="project-desc">An AI-powered document Q&amp;A platform enabling users to upload documents and receive context-aware answers using Retrieval-Augmented Generation (RAG).</p>
+        <ul class="project-highlights">
+          <li>Implemented document chunking, embeddings, retrieval logic, and LLM response generation using LangChain and LangGraph.</li>
+          <li>Designed agentic workflow behavior for retrieving relevant context and generating grounded answers.</li>
+          <li>Developed frontend for document upload, chat interaction, loading states, and result display.</li>
+        </ul>
+        <div class="project-tech">
+          <span class="tech-badge">Python</span>
+          <span class="tech-badge">FastAPI</span>
+          <span class="tech-badge">LangChain</span>
+          <span class="tech-badge">LangGraph</span>
+          <span class="tech-badge">RAG</span>
+          <span class="tech-badge">Ollama</span>
+          <span class="tech-badge">Next.js</span>
+          <span class="tech-badge">React.js</span>
+        </div>
+      </div>
+
+      <!-- Email Compliance Checker -->
+      <div class="project-card reveal">
+        <div class="project-icon">📧</div>
+        <div class="project-name">Email Compliance Checker — Agentic AI</div>
+        <p class="project-desc">An AI-based email compliance system to analyze email content against business rules, tone guidelines, and policy requirements using multi-step AI workflows.</p>
+        <ul class="project-highlights">
+          <li>Implemented multi-step AI workflows to detect sensitive info, risky wording, and policy violations.</li>
+          <li>Used prompt engineering and rule-based validation to generate structured feedback.</li>
+          <li>Built backend APIs to process email inputs and return compliance results.</li>
+        </ul>
+        <div class="project-tech">
+          <span class="tech-badge">Python</span>
+          <span class="tech-badge">FastAPI</span>
+          <span class="tech-badge">LLM</span>
+          <span class="tech-badge">Prompt Engineering</span>
+          <span class="tech-badge">Compliance Automation</span>
+        </div>
+      </div>
+
+      <!-- IASORA -->
+      <div class="project-card reveal">
+        <div class="project-icon">🏥</div>
+        <div class="project-name">IASORA — Healthcare Workflow Platform</div>
+        <p class="project-desc">Healthcare workflow automation platform for configuring and executing clinical and operational workflows using HL7 FHIR data standards.</p>
+        <ul class="project-highlights">
+          <li>Built workflow components for resource queries, transformations, conditions, API actions, and notifications.</li>
+          <li>Worked with FHIR resources — Patient, Observation, Encounter — with associated clinical data structures.</li>
+          <li>Contributed to debugging preview JSON, variable mapping, workflow execution, and dynamic form integration.</li>
+        </ul>
+        <div class="project-tech">
+          <span class="tech-badge">React.js</span>
+          <span class="tech-badge">TypeScript</span>
+          <span class="tech-badge">Python</span>
+          <span class="tech-badge">FastAPI</span>
+          <span class="tech-badge">PostgreSQL</span>
+          <span class="tech-badge">FHIR</span>
+        </div>
+      </div>
+
+      <!-- OakFarm -->
+      <div class="project-card reveal">
+        <div class="project-icon">🛒</div>
+        <div class="project-name">OakFarm — E-Commerce Platform</div>
+        <p class="project-desc">A full-stack e-commerce application with product listing, cart management, user flows, and complete backend API integration.</p>
+        <ul class="project-highlights">
+          <li>Built reusable UI components using Next.js, React.js, Tailwind CSS, and Redux Toolkit.</li>
+          <li>Integrated APIs for product data, user actions, order flows, and database-driven operations.</li>
+          <li>Developed full product lifecycle management from listing to checkout.</li>
+        </ul>
+        <div class="project-tech">
+          <span class="tech-badge">Next.js</span>
+          <span class="tech-badge">React.js</span>
+          <span class="tech-badge">Redux Toolkit</span>
+          <span class="tech-badge">PostgreSQL</span>
+          <span class="tech-badge">REST APIs</span>
+        </div>
+      </div>
+
+      <!-- NightLife -->
+      <div class="project-card reveal">
+        <div class="project-icon">🎬</div>
+        <div class="project-name">NightLife — Media Automation Platform</div>
+        <p class="project-desc">A full-stack MERN application for media management with backend REST APIs handling media-related data and platform workflows.</p>
+        <ul class="project-highlights">
+          <li>Developed backend REST APIs using Node.js and Express.js to manage media-related data.</li>
+          <li>Designed API endpoints for data creation, retrieval, updates, and deletion with validation and error handling.</li>
+          <li>Integrated backend services with React frontend and MongoDB for a scalable end-to-end application.</li>
+        </ul>
+        <div class="project-tech">
+          <span class="tech-badge">Node.js</span>
+          <span class="tech-badge">Express.js</span>
+          <span class="tech-badge">MongoDB</span>
+          <span class="tech-badge">React.js</span>
+          <span class="tech-badge">MERN Stack</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================
+     EDUCATION & CERTIFICATIONS
+     ============================ -->
+<section id="education">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-label">Academic Background</p>
+      <h2 class="section-title">Education &amp; <span>Certifications</span></h2>
+    </div>
+
+    <div class="education-grid">
+
+      <div class="edu-card reveal">
+        <div class="edu-icon">🎓</div>
+        <div class="edu-degree">Master of Computer Applications (MCA)</div>
+        <div class="edu-institution">DG Vaishnav College</div>
+        <div class="edu-grade">⭐ 81%</div>
+      </div>
+
+      <div class="edu-card reveal">
+        <div class="edu-icon">📚</div>
+        <div class="edu-degree">Bachelor of Commerce in Computer Applications</div>
+        <div class="edu-institution">DG Vaishnav College</div>
+        <div class="edu-grade">⭐ 69%</div>
+      </div>
+
+      <div class="edu-card reveal">
+        <div class="edu-icon">🏫</div>
+        <div class="edu-degree">Higher Secondary (HSC)</div>
+        <div class="edu-institution">St. Thomas Matric Hr. Sec. School</div>
+        <div class="edu-grade">⭐ 89%</div>
+      </div>
+
+      <div class="edu-card reveal">
+        <div class="edu-icon">📖</div>
+        <div class="edu-degree">Secondary School (SSLC)</div>
+        <div class="edu-institution">St. Thomas Matric Hr. Sec. School</div>
+        <div class="edu-grade">⭐ 91%</div>
+      </div>
+
+    </div>
+
+    <!-- Certifications -->
+    <div class="cert-section reveal">
+      <div class="cert-header-inner">
+        <p class="section-label">Credentials</p>
+        <h3 class="section-title" style="font-size: 1.75rem;">Certifications</h3>
+      </div>
+      <div class="cert-grid">
+        <div class="cert-card">
+          <div class="cert-icon">🏆</div>
+          <div>
+            <div class="cert-name">Python AI/ML Certification</div>
+            <div class="cert-issuer">GUVI — IIT Madras Research Park</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================
+     RESUME DOWNLOAD
+     ============================ -->
+<section id="resume">
+  <div class="container">
+    <div class="resume-cta-card reveal">
+      <p style="font-size: 3rem; margin-bottom: 16px;">📄</p>
+      <h2>Download My Resume</h2>
+      <p>
+        Get a comprehensive look at my professional experience, skills, and projects.
+        Available as a clean, ATS-friendly PDF — ready for any recruiter or hiring manager.
+      </p>
+      <a href="Balaji_M_Resume.pdf" download class="btn-download" id="resume-download-btn">
+        <i class="fa-solid fa-download"></i> Download Resume PDF
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================
+     CONTACT SECTION
+     ============================ -->
+<section id="contact">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-label">Let's Connect</p>
+      <h2 class="section-title">Get In <span>Touch</span></h2>
+    </div>
+
+    <div class="contact-grid">
+
+      <div class="contact-left reveal-left">
+        <h3>Let's Work Together</h3>
+        <p>
+          I'm actively open to new opportunities — whether it's a full-time role, freelance project,
+          or just a great conversation about AI and tech. Don't hesitate to reach out!
+        </p>
+
+        <div class="contact-links">
+          <a href="mailto:balajikrishna44589@gmail.com" class="contact-link-item" id="contact-email">
+            <div class="contact-link-icon mail"><i class="fa-solid fa-envelope" style="color:#38bdf8"></i></div>
+            <div class="contact-link-info">
+              <span class="clabel">Email</span>
+              <span class="cvalue">balajikrishna44589@gmail.com</span>
+            </div>
+          </a>
+
+          <a href="tel:+918825539047" class="contact-link-item" id="contact-phone">
+            <div class="contact-link-icon phone"><i class="fa-solid fa-phone" style="color:#34d399"></i></div>
+            <div class="contact-link-info">
+              <span class="clabel">Phone</span>
+              <span class="cvalue">+91 8825539047</span>
+            </div>
+          </a>
+
+          <a href="https://linkedin.com/in/balajikrishna1798" target="_blank" rel="noopener" class="contact-link-item" id="contact-linkedin">
+            <div class="contact-link-icon link"><i class="fa-brands fa-linkedin-in" style="color:#a5b4fc"></i></div>
+            <div class="contact-link-info">
+              <span class="clabel">LinkedIn</span>
+              <span class="cvalue">linkedin.com/in/balajikrishna1798</span>
+            </div>
+          </a>
+
+          <a href="https://github.com/balajikrishna1798" target="_blank" rel="noopener" class="contact-link-item" id="contact-github">
+            <div class="contact-link-icon github"><i class="fa-brands fa-github" style="color:#f1f5f9"></i></div>
+            <div class="contact-link-info">
+              <span class="clabel">GitHub</span>
+              <span class="cvalue">github.com/balajikrishna1798</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <div class="reveal-right">
+        <form class="contact-form" id="contact-form" onsubmit="handleFormSubmit(event)">
+          <div class="form-group">
+            <label for="contact-name">Your Name</label>
+            <input type="text" id="contact-name" name="name" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="contact-email-field">Your Email</label>
+            <input type="email" id="contact-email-field" name="email" placeholder="john@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="contact-subject">Subject</label>
+            <input type="text" id="contact-subject" name="subject" placeholder="Job Opportunity / Project Collaboration" />
+          </div>
+          <div class="form-group">
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" placeholder="Tell me about your project or opportunity..." required></textarea>
+          </div>
+          <button type="submit" class="btn-send" id="contact-send-btn">
+            <i class="fa-solid fa-paper-plane"></i> Send Message
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================
+     FOOTER
+     ============================ -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-logo">B<span>M</span></div>
+      <p class="footer-text">© 2025 Balaji M. Crafted with ❤️ and lots of ☕</p>
+      <div class="footer-socials">
+        <a href="mailto:balajikrishna44589@gmail.com" class="footer-social" aria-label="Email">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+        <a href="https://linkedin.com/in/balajikrishna1798" target="_blank" rel="noopener" class="footer-social" aria-label="LinkedIn">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+        <a href="https://github.com/balajikrishna1798" target="_blank" rel="noopener" class="footer-social" aria-label="GitHub">
+          <i class="fa-brands fa-github"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to Top -->
+<button id="back-to-top" aria-label="Back to top">
+  <i class="fa-solid fa-chevron-up"></i>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
